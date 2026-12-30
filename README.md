@@ -1,16 +1,17 @@
 ## Hi there 👋
 
-<!--
-**Gayathri-005/Gayathri-005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an ECE undergraduate at VIT Chennai, India.
 
-Here are some ideas to get you started:
+Interested in technology, design, innovation, and exploring things beyond my coursework.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+This is where I'll be sharing projects, experiments, and things I'm learning along the way.
+---
+
+## A Bit About Me
+- Currently navigating engineering
+- Into design and creative projects
+- Enjoy working with communities and building initiatives
+- Curious about ideas that create real-world impact
+---
+
+*Still learning, still experimenting.*
