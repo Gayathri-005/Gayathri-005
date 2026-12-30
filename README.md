@@ -7,7 +7,7 @@ Interested in technology, design, innovation, and exploring things beyond my cou
 This is where I'll be sharing projects, experiments, and things I'm learning along the way.
 
 
-# A Bit About Me
+## A Bit About Me
 - Currently navigating engineering
 - Into design and creative projects
 - Enjoy working with communities and building initiatives
